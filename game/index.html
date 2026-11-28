@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="scene" tabindex="0" aria-label="Lullock: a ring of crescent tiles around a sleeping moon. Click a tile, or use the arrow keys and Space, to turn it slowly."></canvas>
+
+  <div id="welcome">
+    <p class="eyebrow">lullock</p>
+    <h1>the bedtime puzzle<br>that dims you to sleep</h1>
+    <p class="lede">One slow ring of tiles around a sleeping moon. Turn each tile until
+    its bright edge faces outward, and the room will dim with you — no score,
+    no timer, nothing to win. When the ring rests, breathe with it, then sleep.</p>
+    <button id="begin-button" type="button">begin the wind-down</button>
+    <p class="hint">mouse or keyboard · arrow keys to choose a tile · space to turn it</p>
+  </div>
+
+  <button id="sound-button" type="button" hidden aria-pressed="true">sound on</button>
+  <button id="again-button" type="button" hidden>begin again</button>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

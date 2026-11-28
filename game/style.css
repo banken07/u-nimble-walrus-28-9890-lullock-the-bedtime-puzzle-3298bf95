@@ -1,0 +1,147 @@
+/* Lullock — style.css
+   The page furniture only: the canvas fills the room, and the few words on
+   it sit in a quiet serif, low contrast, nothing sharp. The scene itself
+   is drawn by render.js. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #14122b;
+  overflow: hidden;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+}
+
+#scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  cursor: pointer;
+}
+
+#welcome {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 24px;
+  color: #e9e4f7;
+  background: rgba(10, 9, 26, 0.25);
+  transition: opacity 1.2s ease;
+}
+
+#welcome.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  font: 300 13px Georgia, "Times New Roman", serif;
+  letter-spacing: 0.42em;
+  text-transform: lowercase;
+  color: #b9aee0;
+}
+
+#welcome h1 {
+  margin: 0 0 18px;
+  font: 300 40px/1.25 Georgia, "Times New Roman", serif;
+  font-weight: 300;
+  color: #f4eedd;
+}
+
+.lede {
+  max-width: 520px;
+  margin: 0 0 30px;
+  font: 300 16px/1.7 Georgia, "Times New Roman", serif;
+  color: #cfc8e8;
+}
+
+#begin-button {
+  appearance: none;
+  border: 1px solid rgba(233, 228, 247, 0.45);
+  border-radius: 999px;
+  background: transparent;
+  color: #f4eedd;
+  padding: 13px 34px;
+  font: 300 15px Georgia, "Times New Roman", serif;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.6s ease, border-color 0.6s ease;
+}
+
+#begin-button:hover,
+#begin-button:focus-visible {
+  background: rgba(233, 228, 247, 0.12);
+  border-color: rgba(233, 228, 247, 0.8);
+  outline: none;
+}
+
+.hint {
+  margin: 26px 0 0;
+  font: 300 12.5px Georgia, "Times New Roman", serif;
+  letter-spacing: 0.06em;
+  color: #8f86b8;
+}
+
+#sound-button {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  appearance: none;
+  border: 1px solid rgba(233, 228, 247, 0.25);
+  border-radius: 999px;
+  background: rgba(10, 9, 26, 0.35);
+  color: #cfc8e8;
+  padding: 7px 16px;
+  font: 300 12.5px Georgia, "Times New Roman", serif;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+#sound-button:hover,
+#sound-button:focus-visible {
+  border-color: rgba(233, 228, 247, 0.6);
+  outline: none;
+}
+
+#again-button {
+  position: absolute;
+  left: 50%;
+  bottom: 9%;
+  transform: translateX(-50%);
+  appearance: none;
+  border: 1px solid rgba(233, 228, 247, 0.4);
+  border-radius: 999px;
+  background: transparent;
+  color: #efe8ff;
+  padding: 11px 30px;
+  font: 300 14px Georgia, "Times New Roman", serif;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+#again-button.visible {
+  opacity: 1;
+}
+
+#again-button:hover,
+#again-button:focus-visible {
+  background: rgba(233, 228, 247, 0.1);
+  outline: none;
+}
